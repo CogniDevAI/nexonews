@@ -1,0 +1,264 @@
+{
+  "lastUpdate": "2026-03-25T13:00:00Z",
+  "featured": {
+    "id": "apple-macbook-air-m5",
+    "url": "/articles/apple-macbook-air-m5.html",
+    "title": "Apple Presenta el Nuevo MacBook Air con Chip M5: Rendimiento e IA Potenciados",
+    "excerpt": "Apple anuncia oficialmente el MacBook Air con M5, trayendo rendimiento excepcional y capacidades expandidas de IA al laptop más popular del mundo. Disponible próximamente.",
+    "category": "Tech",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=1200&h=800&fit=crop",
+    "author": "NexoNews",
+    "date": "25 Mar 2026",
+    "readTime": "5 min",
+    "tags": ["Apple", "MacBook Air", "M5", "IA", "Laptop"]
+  },
+  "sidebar": [
+    {
+      "id": "bitcoin-71k-fear-extreme",
+      "url": "/articles/bitcoin-71k-fear-extreme.html",
+      "title": "Bitcoin Mantiene $71K: Fear Index en 14, Miedo Extremo",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&h=400&fit=crop",
+      "excerpt": "BTC consolida en $71K mientras el índice Fear & Greed marca 14 — miedo extremo."
+    },
+    {
+      "id": "ecuador-colombia-reunion-can",
+      "url": "/articles/ecuador-colombia-reunion-can.html",
+      "title": "Ecuador y Colombia Se Reúnen Hoy en la CAN por Crisis",
+      "category": "Ecuador",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600&h=400&fit=crop",
+      "excerpt": "La CAN convoca reunión urgente para buscar acuerdos tras tensiones comerciales y energéticas."
+    },
+    {
+      "id": "binance-ai-pro-trading",
+      "url": "/articles/binance-ai-pro-trading.html",
+      "title": "Binance Lanza AI Pro: Nueva Era del Trading Cripto",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&h=400&fit=crop",
+      "excerpt": "El exchange más grande del mundo presenta su sistema de trading impulsado por IA."
+    }
+  ],
+  "latest": [
+    {
+      "id": "apple-macbook-air-m5",
+      "url": "#",
+      "title": "Apple Presenta MacBook Air con Chip M5: Rendimiento Excepcional",
+      "excerpt": "Nuevo MacBook Air con capacidades de IA expandidas y mayor eficiencia energética.",
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "5 min"
+    },
+    {
+      "id": "bitcoin-71k-fear-extreme",
+      "url": "#",
+      "title": "Bitcoin en $71K con Fear Index en Mínimo: Acumulación Continúa",
+      "excerpt": "El mercado muestra miedo extremo pero las ballenas siguen acumulando BTC.",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    },
+    {
+      "id": "ecuador-colombia-reunion-can",
+      "url": "#",
+      "title": "Ecuador y Colombia Buscan Acuerdos en Reunión de la CAN",
+      "excerpt": "Tensiones por comercio, seguridad y energía llevan a ambos países a negociar.",
+      "category": "Ecuador",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    }
+  ],
+  "tech": [
+    {
+      "id": "apple-macbook-air-m5",
+      "url": "/articles/apple-macbook-air-m5.html",
+      "title": "Apple Presenta el Nuevo MacBook Air con Chip M5: La Nueva Era del Silicio",
+      "excerpt": "Apple anuncia oficialmente el MacBook Air equipado con el chip M5. El laptop más popular del mundo ahora ofrece rendimiento excepcional, eficiencia energética mejorada y capacidades expandidas de inteligencia artificial.",
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "5 min"
+    },
+    {
+      "id": "epic-games-recorta-1000-empleos",
+      "url": "/articles/epic-games-recorta-1000-empleos.html",
+      "title": "Epic Games Recorta Más de 1,000 Empleos Ante Caída de Uso de Fortnite",
+      "excerpt": "El desarrollador de Fortnite anuncia despidos masivos mientras el uso del popular battle royale continúa cayendo. La industria gaming enfrenta ajustes post-pandemia.",
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    },
+    {
+      "id": "apple-ads-maps-usa-canada",
+      "url": "/articles/apple-ads-maps-usa-canada.html",
+      "title": "Apple Llevará Publicidad Pagada a Maps en EE.UU. y Canadá Este Verano",
+      "excerpt": "Apple expandirá su negocio de publicidad con anuncios pagados en Apple Maps para usuarios de Estados Unidos y Canadá a partir del verano 2026.",
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "3 min"
+    },
+    {
+      "id": "gamestop-cae-14-digital",
+      "url": "/articles/gamestop-cae-14-digital.html",
+      "title": "GameStop Reporta Caída del 14% en Ingresos por Cambio a Gaming Digital",
+      "excerpt": "La cadena de videojuegos continúa sufriendo mientras los consumidores migran hacia la compra digital. Las tiendas físicas enfrentan un futuro incierto.",
+      "category": "Tech",
+      "image": "https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "3 min"
+    }
+  ],
+  "crypto": [
+    {
+      "id": "bitcoin-71k-fear-extreme",
+      "url": "/articles/bitcoin-71k-fear-extreme.html",
+      "title": "Bitcoin Mantiene $71K Mientras Fear Index Toca 14: Ballenas Acumulan",
+      "excerpt": "El mercado crypto muestra señales de capitulación con el Fear & Greed Index en 14 — el nivel más bajo en 11 semanas. Sin embargo, los outflows de exchanges sugieren acumulación genuina por parte de inversores grandes.",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1622630998477-20aa696ecb05?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "5 min"
+    },
+    {
+      "id": "binance-ai-pro-trading",
+      "url": "/articles/binance-ai-pro-trading.html",
+      "title": "Binance Lanza AI Pro: Sistema de Trading Impulsado por Inteligencia Artificial",
+      "excerpt": "El exchange más grande del mundo presenta Binance AI Pro el 25 de marzo de 2026. La nueva herramienta utiliza IA avanzada para análisis de mercado y señales de trading automatizadas.",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    },
+    {
+      "id": "blackrock-prediccion-500m-crypto",
+      "url": "/articles/blackrock-prediccion-500m-crypto.html",
+      "title": "BlackRock CEO Predice $500 Millones Anuales de Crypto para 2030",
+      "excerpt": "Larry Fink, CEO de BlackRock, proyecta que la compañía generará $500 millones anuales del negocio crypto para 2030. La firma continúa apostando fuerte por Bitcoin y activos digitales.",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    },
+    {
+      "id": "btc-target-84000-bollinger",
+      "url": "/articles/btc-target-84000-bollinger.html",
+      "title": "Bitcoin Apunta a $84,000: Análisis Técnico con Bollinger Bands",
+      "excerpt": "Tras un exitoso test del promedio móvil de 200 semanas, BTC apunta a un rally del 19-21%. Resistencia clave en $72,800 — un cierre semanal por encima confirmaría el breakout alcista.",
+      "category": "Crypto",
+      "image": "https://images.unsplash.com/photo-1642790106117-e829e14a795f?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    }
+  ],
+  "economy": [
+    {
+      "id": "fed-60-probabilidad-sin-cambios",
+      "url": "/articles/fed-60-probabilidad-sin-cambios.html",
+      "title": "Fed: 60% de Probabilidad de No Mover Tasas en el Resto de 2026",
+      "excerpt": "El mercado de futuros ahora muestra 60% de probabilidad implícita de que la Reserva Federal mantenga la tasa de referencia sin cambios por el resto del año. La inflación y tensiones geopolíticas pesan en las decisiones.",
+      "category": "Economía",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    },
+    {
+      "id": "gasolina-usa-398-galon",
+      "url": "/articles/gasolina-usa-398-galon.html",
+      "title": "Gasolina en EE.UU. Alcanza $3.98 por Galón Ante Alza del Petróleo",
+      "excerpt": "El precio promedio nacional de gasolina regular en Estados Unidos llegó a $3.983 por galón según AAA. El incremento sostenido del crudo continúa presionando los precios al consumidor.",
+      "category": "Economía",
+      "image": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "3 min"
+    },
+    {
+      "id": "barclays-sp500-7650-target",
+      "url": "/articles/barclays-sp500-7650-target.html",
+      "title": "Barclays Eleva Target del S&P 500 a 7,650 Pese a Riesgos",
+      "excerpt": "El banco británico Barclays aumenta su objetivo de fin de año para el S&P 500 a 7,650 a pesar de los riesgos por tensiones en Medio Oriente e inflación persistente.",
+      "category": "Economía",
+      "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min"
+    },
+    {
+      "id": "amazon-spring-sale-marzo",
+      "url": "/articles/amazon-spring-sale-marzo.html",
+      "title": "Amazon Big Spring Sale Comienza Hoy: Una Semana de Ofertas",
+      "excerpt": "La venta de primavera de Amazon arranca el 25 de marzo y se extiende hasta el 31. Descuentos en tecnología, hogar y más durante toda la semana.",
+      "category": "Economía",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "3 min"
+    }
+  ],
+  "ecuador": [
+    {
+      "id": "ecuador-colombia-reunion-can",
+      "url": "/articles/ecuador-colombia-reunion-can.html",
+      "title": "Ecuador y Colombia Buscan Acuerdos Hoy en Reunión de la CAN",
+      "excerpt": "La Comunidad Andina de Naciones reúne a Ecuador y Colombia este 25 de marzo para buscar soluciones tras semanas de tensiones por comercio, seguridad fronteriza y crisis energética.",
+      "category": "Ecuador",
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min",
+      "source": "El Comercio"
+    },
+    {
+      "id": "ecuador-balanza-comercial-superavit",
+      "url": "/articles/ecuador-balanza-comercial-superavit.html",
+      "title": "Ecuador Registra Superávit Comercial de $403 Millones en Enero",
+      "excerpt": "La balanza comercial no petrolera de Ecuador marcó USD 403.57 millones de superávit en enero 2026, señal de solidez económica en medio de un mundo que se reorganiza.",
+      "category": "Ecuador",
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "4 min",
+      "source": "Fideval"
+    },
+    {
+      "id": "ecuador-petroleo-75-dolares",
+      "url": "/articles/ecuador-petroleo-75-dolares.html",
+      "title": "Crudo Ecuatoriano en $75: $20 Sobre lo Presupuestado",
+      "excerpt": "El petróleo ecuatoriano cierra marzo con un precio de aproximadamente USD 75, superando en $20 el presupuesto. Efecto neto positivo para Petroecuador y el Ministerio de Finanzas.",
+      "category": "Ecuador",
+      "image": "https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "3 min",
+      "source": "Expreso"
+    },
+    {
+      "id": "ecuador-dia-nino-por-nacer",
+      "url": "/articles/ecuador-dia-nino-por-nacer.html",
+      "title": "25 de Marzo: Ecuador Conmemora el Día del Niño por Nacer",
+      "excerpt": "El 25 de marzo se celebra el Día del Niño por Nacer y la Fiesta de la Anunciación. Fechas importantes que se conmemoran en Ecuador y a nivel mundial.",
+      "category": "Ecuador",
+      "image": "https://images.unsplash.com/photo-1557825835-70d97c4aa567?w=600&h=400&fit=crop",
+      "author": "NexoNews",
+      "date": "25 Mar 2026",
+      "readTime": "2 min",
+      "source": "Metro Ecuador"
+    }
+  ]
+}

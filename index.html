@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>NexoNews — Noticias de Tecnología, Crypto, Economía y Ecuador | Actualizado Diariamente</title>
+    <meta name="description" content="Tu portal de noticias premium sobre tecnología, criptomonedas, economía y Ecuador. Análisis profundo, información confiable, actualizado cada día a las 8 AM.">
+    <meta name="keywords" content="noticias tecnología, crypto noticias, bitcoin análisis, economía Ecuador, Nvidia, inteligencia artificial, trading crypto, noticias Ecuador hoy">
+    <meta name="author" content="NexoNews">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://nexonews-premium.netlify.app/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nexonews-premium.netlify.app/">
+    <meta property="og:title" content="NexoNews — Noticias de Tecnología, Crypto, Economía y Ecuador">
+    <meta property="og:description" content="Tu portal de noticias premium. Análisis profundo sobre tech, crypto, economía y Ecuador. Actualizado diariamente.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop">
+    <meta property="og:site_name" content="NexoNews">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NexoNews — Noticias de Tecnología, Crypto, Economía y Ecuador">
+    <meta name="twitter:description" content="Tu portal de noticias premium. Análisis profundo sobre tech, crypto, economía y Ecuador.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop">
+    
+    <!-- Additional SEO -->
+    <meta name="theme-color" content="#8B5CF6">
+    <meta name="msapplication-TileColor" content="#8B5CF6">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "NewsMediaOrganization",
+        "name": "NexoNews",
+        "url": "https://nexonews-premium.netlify.app",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://nexonews-premium.netlify.app/logo.png"
+        },
+        "description": "Portal de noticias premium sobre tecnología, criptomonedas, economía y Ecuador",
+        "sameAs": [],
+        "publishingPrinciples": "https://nexonews-premium.netlify.app/about"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "NexoNews",
+        "url": "https://nexonews-premium.netlify.app",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://nexonews-premium.netlify.app/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Nexo<span>News</span></span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Inicio</a></li>
+                    <li><a href="#tech">Tech</a></li>
+                    <li><a href="#crypto">Crypto</a></li>
+                    <li><a href="#economia">Economía</a></li>
+                    <li><a href="#ecuador">Ecuador</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn-subscribe" onclick="document.querySelector('.newsletter').scrollIntoView({behavior:'smooth'})">Suscribirse</button>
+                    <button class="btn-menu" id="menuBtn">☰</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#tech">Tech</a></li>
+            <li><a href="#crypto">Crypto</a></li>
+            <li><a href="#economia">Economía</a></li>
+            <li><a href="#ecuador">Ecuador</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <article class="hero-main" id="heroMain" onclick="openArticle(this.dataset.id)">
+                    <!-- Populated by JS -->
+                </article>
+                <div class="hero-sidebar" id="heroSidebar">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <section class="ad-banner">
+        <div class="container">
+            <div class="ad-placeholder">
+                <span>📢 Espacio Publicitario — <a href="mailto:ads@nexonews.com">Anúnciate aquí</a></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="section" id="latest">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-icon">🔥</span>
+                    Últimas Noticias
+                </h2>
+                <a href="#all-latest" class="see-all" onclick="showAllSection('latest')">Ver todas →</a>
+            </div>
+            <div class="news-grid" id="latestNews">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecuador Section -->
+    <section class="section section-alt" id="ecuador">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-icon">🇪🇨</span>
+                    Ecuador
+                </h2>
+                <a href="#all-ecuador" class="see-all" onclick="showAllSection('ecuador')">Ver más →</a>
+            </div>
+            <p style="color: var(--text-secondary); margin-bottom: 24px; font-size: 14px;">
+                📺 Fuente: <a href="https://youtube.com/@anderssonboscan" target="_blank" style="color: var(--primary);">Andersson Boscán</a>
+            </p>
+            <div class="news-grid" id="ecuadorNews">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Section -->
+    <section class="section" id="tech">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-icon">💻</span>
+                    Tecnología
+                </h2>
+                <a href="#all-tech" class="see-all" onclick="showAllSection('tech')">Ver más →</a>
+            </div>
+            <div class="news-grid" id="techNews">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Crypto Section -->
+    <section class="section section-alt" id="crypto">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-icon">₿</span>
+                    Crypto & Blockchain
+                </h2>
+                <a href="#all-crypto" class="see-all" onclick="showAllSection('crypto')">Ver más →</a>
+            </div>
+            <div class="news-grid" id="cryptoNews">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>📬 Newsletter Diario</h3>
+                    <p>Recibe las noticias más importantes cada mañana en tu correo.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="tu@email.com" required>
+                    <button type="submit">Suscribirse</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economy Section -->
+    <section class="section" id="economia">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-icon">📈</span>
+                    Economía & Finanzas
+                </h2>
+                <a href="#all-economy" class="see-all" onclick="showAllSection('economy')">Ver más →</a>
+            </div>
+            <div class="news-grid" id="economyNews">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- All Articles Modal -->
+    <div class="modal" id="allArticlesModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Todas las Noticias</h2>
+                <button class="modal-close" onclick="closeModal()">✕</button>
+            </div>
+            <div class="news-grid" id="modalArticles">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">Nexo<span>News</span></span>
+                    </a>
+                    <p>Tu fuente diaria de noticias sobre tecnología, crypto, economía y más.</p>
+                    <div class="social-links">
+                        <a href="#">𝕏</a>
+                        <a href="#">in</a>
+                        <a href="#">📸</a>
+                        <a href="https://t.me/nexonews" target="_blank">✈️</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Secciones</h4>
+                    <ul>
+                        <li><a href="#tech">Tecnología</a></li>
+                        <li><a href="#crypto">Crypto</a></li>
+                        <li><a href="#economia">Economía</a></li>
+                        <li><a href="#ecuador">Ecuador</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nosotros</a></li>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Publicidad</a></li>
+                        <li><a href="#">Términos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Fuentes</h4>
+                    <ul>
+                        <li><a href="https://youtube.com/@anderssonboscan" target="_blank">📺 Andersson Boscán</a></li>
+                        <li><a href="#">📧 info@nexonews.com</a></li>
+                        <li><a href="#">📢 ads@nexonews.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 NexoNews. Todos los derechos reservados. | Actualizado diariamente a las 8:00 AM 🇪🇨</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.9);
+            z-index: 2000;
+            overflow-y: auto;
+            padding: 80px 20px 40px;
+        }
+        
+        .modal.active {
+            display: block;
+        }
+        
+        .modal-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+        
+        .modal-header h2 {
+            font-size: 28px;
+            font-weight: 800;
+        }
+        
+        .modal-close {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .modal-close:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+    </style>
+
+    <script>
+        let articlesData = null;
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            loadArticles();
+            setupMobileMenu();
+        });
+
+        async function loadArticles() {
+            try {
+                const response = await fetch('articles.json?' + Date.now());
+                articlesData = await response.json();
+                renderHero(articlesData);
+                renderSection('latestNews', articlesData.latest);
+                renderSection('techNews', articlesData.tech);
+                renderSection('cryptoNews', articlesData.crypto);
+                renderSection('economyNews', articlesData.economy);
+                renderSection('ecuadorNews', articlesData.ecuador);
+            } catch (error) {
+                console.error('Error loading articles:', error);
+            }
+        }
+
+        function renderHero(data) {
+            const featured = data.featured;
+            const heroMain = document.getElementById('heroMain');
+            heroMain.dataset.id = featured.id;
+            heroMain.innerHTML = `
+                <img src="${featured.image}" alt="${featured.title}">
+                <div class="hero-content">
+                    <span class="category">${featured.category}</span>
+                    <h1>${featured.title}</h1>
+                    <div class="meta">
+                        <span>📝 ${featured.author}</span>
+                        <span>📅 ${featured.date}</span>
+                        <span>⏱️ ${featured.readTime}</span>
+                    </div>
+                </div>
+            `;
+
+            const sidebarHTML = data.sidebar.map(article => `
+                <article onclick="openArticle('${article.id}')">
+                    <img src="${article.image}" alt="${article.title}">
+                    <div class="article-content">
+                        <span class="category">${article.category}</span>
+                        <h3>${article.title}</h3>
+                    </div>
+                </article>
+            `).join('');
+            
+            document.getElementById('heroSidebar').innerHTML = sidebarHTML;
+        }
+
+        function renderSection(containerId, articles) {
+            const container = document.getElementById(containerId);
+            if (!container || !articles) return;
+
+            container.innerHTML = articles.slice(0, 3).map(article => `
+                <article class="news-card" onclick="openArticle('${article.id}')">
+                    <div class="card-image">
+                        <img src="${article.image}" alt="${article.title}" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">${article.category}</span>
+                        <h3>${article.title}</h3>
+                        <p>${article.excerpt}</p>
+                        <div class="meta">
+                            <span>${article.date || 'Hoy'}</span>
+                            <span>${article.readTime || '3 min'} lectura</span>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function openArticle(id) {
+            window.location.href = `article.html?id=${id}`;
+        }
+
+        function showAllSection(section) {
+            if (!articlesData) return;
+            
+            const titles = {
+                'latest': '🔥 Últimas Noticias',
+                'tech': '💻 Tecnología',
+                'crypto': '₿ Crypto & Blockchain',
+                'economy': '📈 Economía & Finanzas',
+                'ecuador': '🇪🇨 Ecuador'
+            };
+            
+            const articles = articlesData[section] || [];
+            
+            document.getElementById('modalTitle').textContent = titles[section] || 'Todas las Noticias';
+            document.getElementById('modalArticles').innerHTML = articles.map(article => `
+                <article class="news-card" onclick="openArticle('${article.id}')">
+                    <div class="card-image">
+                        <img src="${article.image}" alt="${article.title}" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">${article.category}</span>
+                        <h3>${article.title}</h3>
+                        <p>${article.excerpt}</p>
+                        <div class="meta">
+                            <span>${article.date || 'Hoy'}</span>
+                            <span>${article.readTime || '3 min'} lectura</span>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+            
+            document.getElementById('allArticlesModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            document.getElementById('allArticlesModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function setupMobileMenu() {
+            const menuBtn = document.getElementById('menuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('active');
+                    this.textContent = mobileMenu.classList.contains('active') ? '✕' : '☰';
+                });
+            }
+        }
+
+        function subscribeNewsletter(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input[type="email"]').value;
+            alert(`¡Gracias por suscribirte! ${email} recibirá nuestro newsletter diario a las 8:00 AM.`);
+            e.target.reset();
+        }
+
+        // Close modal on escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        // Close modal on background click
+        document.getElementById('allArticlesModal').addEventListener('click', function(e) {
+            if (e.target === this) closeModal();
+        });
+
+        // Auto-refresh articles every 5 minutes
+        setInterval(loadArticles, 300000);
+    </script>
+</body>
+</html>

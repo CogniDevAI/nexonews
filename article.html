@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>Artículo — NexoNews</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .article-page {
+            padding: 100px 0 60px;
+        }
+        
+        .article-header {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            text-align: center;
+        }
+        
+        .article-header .category {
+            display: inline-block;
+            background: var(--gradient-1);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+        
+        .article-header h1 {
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+        
+        .article-header .excerpt {
+            font-size: 20px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        
+        .article-meta {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+        
+        .article-meta span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .article-image {
+            max-width: 1000px;
+            margin: 0 auto 40px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+        }
+        
+        .article-image img {
+            width: 100%;
+            height: auto;
+        }
+        
+        .article-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .article-content p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 24px;
+        }
+        
+        .article-content h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 40px 0 20px;
+        }
+        
+        .article-content h3 {
+            font-size: 22px;
+            font-weight: 600;
+            margin: 32px 0 16px;
+        }
+        
+        .article-content blockquote {
+            border-left: 4px solid var(--primary);
+            padding-left: 24px;
+            margin: 32px 0;
+            font-size: 20px;
+            font-style: italic;
+            color: var(--text-primary);
+        }
+        
+        .article-content ul, .article-content ol {
+            margin: 24px 0;
+            padding-left: 24px;
+        }
+        
+        .article-content li {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+        
+        .article-tags {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid var(--border);
+        }
+        
+        .article-tags a {
+            background: var(--bg-card);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 14px;
+            color: var(--text-secondary);
+            border: 1px solid var(--border);
+        }
+        
+        .article-tags a:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        
+        .share-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        
+        .share-btn {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .share-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+        
+        .related-articles {
+            margin-top: 80px;
+            padding-top: 60px;
+            border-top: 1px solid var(--border);
+        }
+        
+        .related-articles h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        @media (max-width: 768px) {
+            .article-header h1 {
+                font-size: 28px;
+            }
+            
+            .article-header .excerpt {
+                font-size: 16px;
+            }
+            
+            .article-meta {
+                flex-direction: column;
+                gap: 8px;
+            }
+            
+            .article-content p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="/" class="logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">Nexo<span>News</span></span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="/">Inicio</a></li>
+                    <li><a href="/#tech">Tech</a></li>
+                    <li><a href="/#crypto">Crypto</a></li>
+                    <li><a href="/#economia">Economía</a></li>
+                    <li><a href="/#ecuador">Ecuador</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="btn-subscribe">Suscribirse</button>
+                    <button class="btn-menu" id="menuBtn">☰</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="article-page">
+        <div class="container">
+            <a href="/" class="back-link">← Volver a inicio</a>
+            
+            <article>
+                <header class="article-header">
+                    <span class="category" id="articleCategory">Cargando...</span>
+                    <h1 id="articleTitle">Cargando artículo...</h1>
+                    <p class="excerpt" id="articleExcerpt"></p>
+                    <div class="article-meta">
+                        <span>📝 <span id="articleAuthor">NexoNews</span></span>
+                        <span>📅 <span id="articleDate"></span></span>
+                        <span>⏱️ <span id="articleReadTime"></span></span>
+                    </div>
+                </header>
+                
+                <div class="article-image">
+                    <img id="articleImage" src="" alt="">
+                </div>
+                
+                <div class="article-content" id="articleContent">
+                    <!-- Content loaded by JS -->
+                </div>
+                
+                <div class="article-tags" id="articleTags">
+                    <!-- Tags loaded by JS -->
+                </div>
+                
+                <div class="share-buttons">
+                    <button class="share-btn" onclick="shareTwitter()">𝕏</button>
+                    <button class="share-btn" onclick="shareFacebook()">f</button>
+                    <button class="share-btn" onclick="shareLinkedIn()">in</button>
+                    <button class="share-btn" onclick="shareWhatsApp()">📱</button>
+                    <button class="share-btn" onclick="copyLink()">🔗</button>
+                </div>
+            </article>
+            
+            <section class="related-articles">
+                <h2>📰 Artículos Relacionados</h2>
+                <div class="news-grid" id="relatedArticles">
+                    <!-- Related articles loaded by JS -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>© 2026 NexoNews. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const articleId = new URLSearchParams(window.location.search).get('id');
+        
+        async function loadArticle() {
+            try {
+                const response = await fetch('articles.json?' + Date.now());
+                const data = await response.json();
+                
+                // Find the article in all sections
+                const allArticles = [
+                    data.featured,
+                    ...data.sidebar,
+                    ...data.latest,
+                    ...data.tech,
+                    ...data.crypto,
+                    ...data.economy,
+                    ...(data.ecuador || [])
+                ];
+                
+                const article = allArticles.find(a => a.id === articleId);
+                
+                if (article) {
+                    renderArticle(article);
+                    renderRelated(allArticles.filter(a => a.id !== articleId).slice(0, 3));
+                } else {
+                    document.getElementById('articleTitle').textContent = 'Artículo no encontrado';
+                }
+            } catch (error) {
+                console.error('Error loading article:', error);
+            }
+        }
+        
+        function renderArticle(article) {
+            document.title = `${article.title} — NexoNews`;
+            document.getElementById('articleCategory').textContent = article.category;
+            document.getElementById('articleTitle').textContent = article.title;
+            document.getElementById('articleExcerpt').textContent = article.excerpt || '';
+            document.getElementById('articleAuthor').textContent = article.author || 'NexoNews';
+            document.getElementById('articleDate').textContent = article.date || 'Hoy';
+            document.getElementById('articleReadTime').textContent = article.readTime || '3 min';
+            document.getElementById('articleImage').src = article.image;
+            document.getElementById('articleImage').alt = article.title;
+            
+            // Generate article content
+            const content = article.content || generateContent(article);
+            document.getElementById('articleContent').innerHTML = content;
+            
+            // Generate tags
+            const tags = article.tags || [article.category, 'Noticias', '2026'];
+            document.getElementById('articleTags').innerHTML = tags.map(tag => 
+                `<a href="/?tag=${encodeURIComponent(tag)}">#${tag}</a>`
+            ).join('');
+        }
+        
+        function generateContent(article) {
+            return `
+                <p>${article.excerpt || article.title}</p>
+                <p>Esta noticia está siendo cubierta por el equipo de NexoNews. Mantente informado con las últimas actualizaciones sobre ${article.category.toLowerCase()}.</p>
+                <h2>Puntos Clave</h2>
+                <ul>
+                    <li>Desarrollo importante en el sector de ${article.category}</li>
+                    <li>Impacto esperado en los próximos días</li>
+                    <li>Análisis de expertos sobre la situación</li>
+                </ul>
+                <p>Seguiremos actualizando esta historia conforme se desarrollen los acontecimientos. Suscríbete a nuestro newsletter para recibir las noticias más importantes directamente en tu correo.</p>
+                <blockquote>"Mantenerse informado es la mejor estrategia en tiempos de cambio." — NexoNews</blockquote>
+                <p>Para más información sobre este y otros temas, visita nuestras secciones especializadas.</p>
+            `;
+        }
+        
+        function renderRelated(articles) {
+            document.getElementById('relatedArticles').innerHTML = articles.map(article => `
+                <article class="news-card" onclick="window.location.href='article.html?id=${article.id}'">
+                    <div class="card-image">
+                        <img src="${article.image}" alt="${article.title}" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">${article.category}</span>
+                        <h3>${article.title}</h3>
+                    </div>
+                </article>
+            `).join('');
+        }
+        
+        function shareTwitter() {
+            window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(window.location.href)}&text=${encodeURIComponent(document.getElementById('articleTitle').textContent)}`, '_blank');
+        }
+        
+        function shareFacebook() {
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(window.location.href)}`, '_blank');
+        }
+        
+        function shareLinkedIn() {
+            window.open(`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(window.location.href)}`, '_blank');
+        }
+        
+        function shareWhatsApp() {
+            window.open(`https://wa.me/?text=${encodeURIComponent(document.getElementById('articleTitle').textContent + ' ' + window.location.href)}`, '_blank');
+        }
+        
+        function copyLink() {
+            navigator.clipboard.writeText(window.location.href);
+            alert('¡Enlace copiado!');
+        }
+        
+        loadArticle();
+    </script>
+</body>
+</html>
